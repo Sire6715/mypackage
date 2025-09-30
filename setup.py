@@ -8,7 +8,7 @@ setup(
     description='EDSA example python package',
     long_description=open('README.md').read(),
     install_requires=['numpy'],
-    url='https://github.com/<username>/<package-name>',
+    url='http://github.com/Sire6715/mypackage',
     author='Prince Uche',
-    author_email='uchepibe##2'
+    author_email='uchepibe@gmail.com'
 )
